@@ -11,7 +11,7 @@
     "upgrade": "npm update @motionbug/setupmanagerhud-core && npm run sync"
   },
   "dependencies": {
-    "@motionbug/setupmanagerhud-core": "^1.2.5"
+    "@motionbug/setupmanagerhud-core": "^2.0.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20241127.0",
